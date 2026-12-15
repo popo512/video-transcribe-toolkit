@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# working folders produced by the scripts
+work/
+chunks/
+part_*.json
+transcript.json
+transcript.html
+audio.*
